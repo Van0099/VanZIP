@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VanZIP.Core/VanZIP.Core.csproj" />
+  <Project Path="VanZIP/VanZIP.csproj" />
+</Solution>

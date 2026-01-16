@@ -1,0 +1,36 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:models="using:VanZIP.Core.Models"
+        xmlns:vm="clr-namespace:VanZIP.ViewModels"
+        x:Class="VanZIP.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Background="Transparent"
+        TransparencyLevelHint="AcrylicBlur"
+        Title="VanZIP"
+        Width="1000" Height="600">
+
+    <Window.DataContext>
+        <vm:MainWindowViewModel/>
+    </Window.DataContext>
+
+    <DockPanel Margin="10">
+        <Button Content="Открыть архив"
+                DockPanel.Dock="Top"
+                Command="{Binding OpenArchiveCommand}"
+                CommandParameter="{Binding RelativeSource={RelativeSource AncestorType=Window}}"
+                Margin="0,0,0,10"/>
+        <TreeView ItemsSource="{Binding Entries}">
+            <TreeView.DataTemplates>
+                <TreeDataTemplate DataType="models:EntryNode" ItemsSource="{Binding Children}">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <TextBlock Text="{Binding Name}" Width="300"/>
+                        <TextBlock Text="{Binding SizeReadable}" Width="100"/>
+                        <TextBlock Text="{Binding LastModified}" Width="130"/>
+                        <TextBlock Text="{Binding Extension}" Width="100"/>
+                        <TextBlock Text="{Binding AssociatedProgram}" Width="400"/>
+                    </StackPanel>
+                </TreeDataTemplate>
+            </TreeView.DataTemplates>
+        </TreeView>
+    </DockPanel>
+</Window>

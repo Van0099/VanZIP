@@ -1,0 +1,238 @@
+{
+  ".txt": "Блокнот, Notepad++, VS Code",
+  ".json": "Блокнот, Notepad++, VS Code, JSON Editor",
+  ".xml": "Блокнот, Notepad++, VS Code, XML Editor",
+  ".csv": "Excel, Блокнот, LibreOffice Calc",
+  ".xlsx": "Microsoft Excel, LibreOffice Calc, Google Sheets",
+  ".xls": "Microsoft Excel, LibreOffice Calc",
+  ".docx": "Microsoft Word, LibreOffice Writer, Google Docs",
+  ".doc": "Microsoft Word, LibreOffice Writer",
+  ".pptx": "Microsoft PowerPoint, LibreOffice Impress",
+  ".ppt": "Microsoft PowerPoint, LibreOffice Impress",
+
+  ".jpg": "Paint, Photoshop, GIMP, Paint.NET, Фото",
+  ".jpeg": "Paint, Photoshop, GIMP, Paint.NET, Фото",
+  ".png": "Paint, Photoshop, GIMP, Paint.NET, Фото",
+  ".gif": "Photoshop, GIMP, Paint.NET, браузер",
+  ".bmp": "Paint, Photoshop, GIMP",
+  ".svg": "Inkscape, браузер, Adobe Illustrator",
+  ".tiff": "Photoshop, GIMP, Paint.NET",
+  ".webp": "Photoshop, GIMP, браузер",
+  ".ico": "ICO Converter, Paint.NET, GIMP",
+
+  ".pdf": "Adobe Acrobat, Foxit Reader, браузер, Sumatra PDF",
+  ".eps": "Adobe Illustrator, Inkscape, CorelDRAW",
+
+  ".zip": "WinRAR, 7-Zip, WinZIP, Explorer",
+  ".7z": "7-Zip, WinRAR",
+  ".rar": "WinRAR, 7-Zip",
+  ".tar": "7-Zip, WinRAR, PeaZip",
+  ".gz": "7-Zip, WinRAR",
+  ".bz2": "7-Zip",
+
+  ".mp3": "Windows Media Player, VLC, AIMP, iTunes",
+  ".wav": "Windows Media Player, VLC, Audacity",
+  ".flac": "VLC, Foobar2000, AIMP",
+  ".aac": "Windows Media Player, VLC, iTunes",
+  ".ogg": "VLC, Foobar2000",
+
+  ".mp4": "Windows Media Player, VLC, MPC-HC, QuickTime",
+  ".avi": "Windows Media Player, VLC, MPC-HC",
+  ".mkv": "VLC, MPC-HC, PotPlayer",
+  ".mov": "QuickTime, VLC, Windows Media Player",
+  ".wmv": "Windows Media Player, VLC",
+  ".flv": "VLC, MPC-HC",
+  ".webm": "VLC, браузер, MPC-HC",
+
+  ".exe": "Windows (исполняемый файл)",
+  ".msi": "Windows Installer",
+  ".bat": "Блокнот, командная строка",
+  ".cmd": "Блокнот, командная строка",
+  ".ps1": "Windows PowerShell, VS Code",
+  ".sh": "Git Bash, терминал Linux, Notepad++",
+
+  ".html": "Браузер, Notepad++, VS Code, Sublime Text",
+  ".htm": "Браузер, Notepad++, VS Code",
+  ".css": "Notepad++, VS Code, Sublime Text",
+  ".js": "VS Code, Notepad++, Sublime Text, WebStorm",
+  ".php": "VS Code, PHPStorm, Notepad++, Sublime Text",
+  ".py": "VS Code, PyCharm, IDLE, Notepad++",
+  ".java": "IntelliJ IDEA, Eclipse, VS Code, Notepad++",
+  ".cpp": "Visual Studio, VS Code, CLion, Notepad++",
+  ".c": "Visual Studio, VS Code, CLion, Notepad++",
+  ".cs": "Visual Studio, VS Code, Rider",
+  ".rb": "VS Code, RubyMine, Notepad++",
+  ".go": "VS Code, GoLand, Notepad++",
+
+  ".sql": "MySQL Workbench, pgAdmin, VS Code, Notepad++",
+  ".db": "SQLite Browser, DB Browser",
+  ".sqlite": "SQLite Browser, DB Browser",
+
+  ".psd": "Adobe Photoshop, GIMP",
+  ".ai": "Adobe Illustrator, Inkscape",
+  ".cdr": "CorelDRAW",
+  ".indd": "Adobe InDesign",
+
+  ".iso": "Daemon Tools, UltraISO, Explorer (Windows 8+)",
+  ".dmg": "macOS (образ диска)",
+
+  ".ttf": "Windows Font Viewer",
+  ".otf": "Windows Font Viewer",
+  ".woff": "Браузер",
+
+  ".log": "Блокнот, Notepad++, VS Code",
+  ".ini": "Блокнот, Notepad++",
+  ".cfg": "Блокнот, Notepad++",
+  ".yml": "VS Code, Notepad++, Sublime Text",
+  ".yaml": "VS Code, Notepad++, Sublime Text",
+
+  ".odt": "LibreOffice Writer, OpenOffice Writer",
+  ".ods": "LibreOffice Calc, OpenOffice Calc",
+  ".odp": "LibreOffice Impress, OpenOffice Impress",
+
+  ".torrent": "μTorrent, qBittorrent, BitTorrent",
+
+  ".apk": "Android (пакет приложения)",
+  ".ipa": "iOS (пакет приложения)",
+
+  ".rtf": "Microsoft Word, WordPad, LibreOffice Writer",
+  ".md": "VS Code, Notepad++, Typora, Markdown Editor",
+
+  ".gradle": "VS Code, IntelliJ IDEA, Android Studio, Notepad++",
+  ".gitignore": "VS Code, Notepad++, Sublime Text",
+  ".dockerfile": "VS Code, Notepad++, Docker Desktop",
+  ".env": "VS Code, Notepad++, Sublime Text",
+  ".toml": "VS Code, Notepad++, Sublime Text",
+  ".lock": "VS Code, Notepad++",
+  ".gitattributes": "VS Code, Notepad++",
+
+  ".swift": "Xcode, VS Code, AppCode",
+  ".kt": "Android Studio, IntelliJ IDEA, VS Code",
+  ".kts": "Android Studio, IntelliJ IDEA, VS Code",
+  ".scala": "IntelliJ IDEA, VS Code, Scala IDE",
+
+  ".vue": "VS Code, WebStorm, Sublime Text",
+  ".ts": "VS Code, WebStorm, Sublime Text",
+  ".tsx": "VS Code, WebStorm, Sublime Text",
+  ".jsx": "VS Code, WebStorm, Sublime Text",
+
+  ".scss": "VS Code, WebStorm, Sublime Text",
+  ".sass": "VS Code, WebStorm, Sublime Text",
+  ".less": "VS Code, WebStorm, Sublime Text",
+  ".styl": "VS Code, WebStorm",
+
+  ".rst": "VS Code, Notepad++, Sublime Text",
+  ".tex": "TeXstudio, Overleaf, VS Code",
+  ".bib": "TeXstudio, Overleaf, VS Code",
+
+  ".heic": "Photoshop, GIMP, XnView",
+  ".heif": "Photoshop, GIMP, XnView",
+  ".raw": "Photoshop, Lightroom, GIMP",
+  ".cr2": "Photoshop, Lightroom, GIMP",
+  ".nef": "Photoshop, Lightroom, GIMP",
+
+  ".m4a": "Windows Media Player, VLC, iTunes",
+  ".wma": "Windows Media Player, VLC",
+  ".opus": "VLC, Foobar2000",
+
+  ".m4v": "QuickTime, VLC, Windows Media Player",
+  ".mpg": "Windows Media Player, VLC, MPC-HC",
+  ".mpeg": "Windows Media Player, VLC, MPC-HC",
+  ".3gp": "VLC, Windows Media Player",
+
+  ".jar": "Java Runtime Environment, 7-Zip",
+  ".war": "Java Runtime Environment, 7-Zip",
+  ".ear": "Java Runtime Environment, 7-Zip",
+
+  ".dll": "Windows (библиотека), Dependency Walker",
+  ".sys": "Windows (системный файл)",
+  ".reg": "Блокнот, Редактор реестра",
+
+  ".epub": "Calibre, Adobe Digital Editions, браузер",
+  ".mobi": "Calibre, Kindle",
+  ".azw": "Calibre, Kindle",
+  ".fb2": "Calibre, FBReader",
+
+  ".key": "Keynote, LibreOffice Impress",
+  ".numbers": "Numbers, LibreOffice Calc",
+  ".pages": "Pages, LibreOffice Writer",
+
+  ".pkg": "macOS (установочный пакет)",
+  ".deb": "Debian Package Manager",
+  ".rpm": "RPM Package Manager",
+
+  ".cer": "Браузер, КриптоПро",
+  ".pem": "Блокнот, VS Code, OpenSSL",
+  ".crt": "Браузер, КриптоПро",
+  ".pfx": "КриптоПро, OpenSSL",
+
+  ".unity": "Unity Engine",
+  ".unitypackage": "Unity Engine",
+  ".blend": "Blender",
+  ".fbx": "Blender, Maya, 3ds Max",
+  ".obj": "Blender, Maya, 3ds Max",
+  ".stl": "Blender, Cura, PrusaSlicer",
+
+  ".scad": "OpenSCAD",
+  ".gcode": "Cura, PrusaSlicer, Notepad++",
+
+  ".pdb": "Visual Studio, Debugging Tools",
+  ".ilk": "Visual Studio",
+  ".suo": "Visual Studio",
+  ".sln": "Visual Studio, VS Code, Rider",
+  ".vcxproj": "Visual Studio",
+  ".csproj": "Visual Studio, VS Code, Rider",
+
+  ".patch": "VS Code, Notepad++, Git",
+  ".diff": "VS Code, Notepad++, Git",
+
+  ".tsv": "Excel, Блокнот, LibreOffice Calc",
+
+  ".djvu": "WinDjView, Sumatra PDF",
+  ".xps": "XPS Viewer, браузер",
+
+  ".lnk": "Windows (ярлык)",
+  ".url": "Браузер, Блокнот",
+
+  ".eml": "Microsoft Outlook, Thunderbird, Блокнот",
+  ".msg": "Microsoft Outlook, Thunderbird",
+  ".pst": "Microsoft Outlook",
+  ".ost": "Microsoft Outlook",
+
+  ".ics": "Microsoft Outlook, Google Calendar",
+  ".vcf": "Microsoft Outlook, Контакты Windows",
+
+  ".accdb": "Microsoft Access",
+  ".mdb": "Microsoft Access, LibreOffice Base",
+
+  ".mat": "MATLAB",
+  ".m": "MATLAB, Octave",
+  ".r": "RStudio, VS Code",
+  ".ipynb": "Jupyter Notebook, VS Code",
+
+  ".asm": "VS Code, Notepad++, Sublime Text",
+  ".s": "VS Code, Notepad++, Sublime Text",
+  ".pas": "Delphi, Lazarus, VS Code",
+  ".pl": "VS Code, Notepad++, Sublime Text",
+  ".lua": "VS Code, Notepad++, Sublime Text",
+  ".perl": "VS Code, Notepad++, Sublime Text",
+  ".h": "VS Code, Visual Studio, CLion",
+  ".hpp": "VS Code, Visual Studio, CLion",
+  ".mm": "Xcode, VS Code",
+
+  ".xaml": "Visual Studio, VS Code, Blend",
+  ".axaml": "Avalonia Studio, VS Code",
+
+  ".psb": "Adobe Photoshop",
+  ".clip": "Clip Studio Paint",
+  ".kra": "Krita",
+  ".xcf": "GIMP",
+
+  ".m3u": "VLC, Windows Media Player, Блокнот",
+  ".m3u8": "VLC, Блокнот",
+  ".pls": "VLC, Windows Media Player, Блокнот",
+
+  ".swf": "Adobe Flash Player, браузер",
+  ".fla": "Adobe Animate",
+  ".swc": "Adobe Flash"
+}
